@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "chestsearch",
+  "version": "${version}",
+  "name": "MineBounds Chest Search",
+  "description": "Type a name in an open chest: matching items light up and the rest dims.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["io.github.chestsearch.ChestSearchClient"]
+  },
+  "mixins": ["chestsearch.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

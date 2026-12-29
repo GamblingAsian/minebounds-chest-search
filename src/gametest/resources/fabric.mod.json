@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "chestsearch-gametest",
+  "version": "1.0.0",
+  "name": "MineBounds Chest Search game tests",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-client-gametest": ["io.github.chestsearch.ChestSearchGameTest"]
+  },
+  "depends": { "chestsearch": "*", "jei": "*" }
+}
