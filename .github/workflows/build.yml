@@ -53,15 +53,6 @@ jobs:
             build/run/clientGameTest/logs
             build/run/clientGameTest/crash-reports
 
-      - name: TEMP print screenshots
-        if: ${{ !cancelled() }}
-        run: |
-          sudo apt-get install -y imagemagick >/dev/null
-          for f in build/run/clientGameTest/screenshots/*.png; do
-            convert "$f" -quality 80 /tmp/s.jpg
-            echo "SHOT $(basename "$f")"; base64 -w 4000 /tmp/s.jpg; echo ENDSHOT
-          done
-
       # The mod's auto-updater downloads from these releases.
       - name: Publish release
         if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
